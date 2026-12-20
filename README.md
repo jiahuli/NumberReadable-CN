@@ -159,4 +159,8 @@ python -m PyInstaller --onefile --windowed --name "number-readable" number-reada
 
 ## 许可
 
-MIT License
+本项目以 **MIT + NO CLAUDE License (MITNC-1.0)** 授权发布，SPDX 标识 `LicenseRef-MITNC-1.0`，全文见 [LICENSE](LICENSE)。
+
+- 基于 MIT 条款：允许复制、修改、合并、发布、分发、再许可和销售，需保留版权与许可声明。
+- 明确排除 Anthropic, PBC 及其关联方（含 Claude、Claude Code、ClaudeBot 等爬虫、训练/评测管道与内部研究模型），不向其授予任何权利，并保留文本与数据挖掘权利。
+- 属于源码可用（source-available）许可，不属于 OSI 认可的开源许可。
